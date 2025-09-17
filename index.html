@@ -1,0 +1,136 @@
+const AliMohamedAliCV = () => {
+  const experience = [
+    {
+      company: "Gates Developments",
+      role: "Senior Document Controller",
+      location: "New Administrative Capital (R7 – i3)",
+      period: "2023 - Present",
+      project: "Catalan Compound & Catalan Mall",
+      details: [
+        "Owner: Central Auditing Organization",
+        "Real estate developer: Gates",
+        "Supervision Consultant: Lotus Engineering Consulting Office"
+      ]
+    },
+    {
+      company: "Kased Khair",
+      role: "Document Control",
+      location: "New Administrative Capital",
+      period: "2021 - 2023",
+      project: "Central Bus Station",
+      details: [
+        "Owner: ACUD (Administrative Capital for Urban Development Company)",
+        "General Consultant: Armed Forces Engineering Authority",
+        "Structural Consultant: ACE Consulting Engineers",
+        "General Contractor: Arab Contractors"
+      ]
+    },
+    {
+      company: "Techno Build",
+      role: "Document Control",
+      location: "New Administrative Capital",
+      period: "2020 - 2021",
+      project: "International Capital University",
+      details: [
+        "Owner: Administrative Capital International Education Company",
+        "General Consultant: Benna",
+        "General Contractor: Techno Build"
+      ]
+    },
+    {
+      company: "ORASCOM",
+      role: "Document Control",
+      location: "New Administrative Capital",
+      period: "2018 - 2020",
+      project: "Opera house",
+      details: [
+        "Owner: ACUD (Administrative Capital for Urban Development Company)",
+        "General Consultant: ECG (Engineering Consultants Group)",
+        "General Contractor: Orascom"
+      ]
+    }
+  ];
+
+  const skills = [
+    "DoubleClick",
+    "Document Management System",
+    "Microsoft Office (Word, Excel, PowerPoint)",
+    "Outlook",
+    "AutoCAD",
+    "Electronic Archiving & ERP Systems",
+    "Data Analysis",
+    "Aconex",
+    "Power Query & Power Pivot",
+    "Power BI"
+  ];
+
+  return (
+    <div className="min-h-screen bg-background text-foreground font-sans max-w-5xl mx-auto p-6">
+      {/* Header */}
+      <header className="mb-10 text-center">
+        <h1 className="text-4xl font-bold mb-1">Ali Mohamed Ali</h1>
+        <p className="text-xl font-semibold text-primary mb-1">Senior Document Controller</p>
+        <p className="text-muted-foreground mb-1">Giza, Egypt</p>
+        <p className="text-muted-foreground">
+          <span className="mr-4">📞 01112207344</span>
+          <span>✉️ ali.muhammed96@gmail.com</span>
+        </p>
+      </header>
+
+      {/* Professional Summary */}
+      <section className="mb-12">
+        <h2 className="text-2xl font-semibold mb-4 border-b border-primary pb-2">Professional Summary</h2>
+        <p className="text-muted-foreground leading-relaxed">
+          Meticulous Senior Document Controller with over 7 years of experience in managing and supporting documentation systems for large organizations. Skilled in implementing document control procedures, ensuring compliance with ISO standards, and supporting cross-functional teams. Proven ability to develop and support digital archiving systems, manage confidential records, and streamline document workflows to support operational excellence.
+        </p>
+      </section>
+
+      {/* Professional Experience */}
+      <section className="mb-12">
+        <h2 className="text-2xl font-semibold mb-6 border-b border-primary pb-2">Professional Experience</h2>
+        <div className="space-y-8">
+          {experience.map((job, idx) => (
+            <div key={idx} className="border-l-4 border-primary pl-5">
+              <h3 className="text-xl font-semibold">{job.role} @ {job.company}</h3>
+              <p className="text-primary font-medium">{job.location}</p>
+              <p className="text-muted-foreground italic mb-2">{job.period}</p>
+              <p className="font-semibold mb-1">Project: {job.project}</p>
+              <ul className="list-disc list-inside text-muted-foreground space-y-1">
+                {job.details.map((detail, i) => (
+                  <li key={i}>{detail}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Education */}
+      <section className="mb-12">
+        <h2 className="text-2xl font-semibold mb-4 border-b border-primary pb-2">Education</h2>
+        <div className="border-l-4 border-primary pl-5 text-muted-foreground">
+          <h3 className="text-xl font-semibold">Helwan University</h3>
+          <p className="italic mb-1">Faculty of Arts, Department of Geography and Geographic Information Systems</p>
+          <p>Bachelor’s degree, 2018</p>
+        </div>
+      </section>
+
+      {/* Technical Skills */}
+      <section>
+        <h2 className="text-2xl font-semibold mb-4 border-b border-primary pb-2">Technical Skills</h2>
+        <ul className="list-disc list-inside text-muted-foreground space-y-1 columns-2 md:columns-3">
+          {skills.map((skill, idx) => (
+            <li key={idx}>{skill}</li>
+          ))}
+        </ul>
+      </section>
+
+      {/* Footer */}
+      <footer className="mt-16 text-center text-muted-foreground text-sm">
+        © 2024 Ali Mohamed Ali. All rights reserved.
+      </footer>
+    </div>
+  );
+};
+
+export default AliMohamedAliCV;
